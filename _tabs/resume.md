@@ -24,7 +24,7 @@ order: 5
 * Applied AI coding agents (Claude) to accelerate ramp-up, cutting the typical learning curve for a legacy enterprise language.
 * Developed ABAP unit tests that run in the dev environment every time a transport is triggered, increasing coverage for the ABAP codebase.
 
-**2024 - 2026**
+**2024 - Present**
 * Feature development for the Ariba Supplier Dashboard in the SAP4Me project, a micro-frontend SAP Cloud Application Programming Model (CAP) application, replacing SAP's Biller Direct platform.
 * Delivery of new functionalities and bug fixes through a CI/CD pipeline (Git, GitHub, Jenkins), supporting rapid iteration and deployment.
 * Reliability improvements by implementing unit tests with Sinon and QUnit, reducing production bugs.
