@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-ruby "3.4.8"
+ruby "3.4"
 
 gem "jekyll-theme-chirpy", "~> 7.4", ">= 7.4.1"
 
