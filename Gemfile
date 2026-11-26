@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-ruby "3.4.13"
+ruby "~> 3.4.0"
 
 gem "jekyll-theme-chirpy", "~> 7.4", ">= 7.4.1"
 
@@ -14,3 +14,4 @@ platforms :windows, :jruby do
 end
 
 gem "wdm", "~> 0.2.0", :platforms => [:windows]
+
